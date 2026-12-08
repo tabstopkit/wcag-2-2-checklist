@@ -1,0 +1,19 @@
+Tabstop Kit WCAG 2.2 AA audit checklist
+Copyright (c) Tabstop Kit
+
+The checklist text in this repository (README.md and checklist.csv) is
+licensed under the Creative Commons Attribution 4.0 International license
+(CC BY 4.0).
+
+You may share and adapt the material for any purpose, including commercially,
+if you give appropriate credit, link to the license, and indicate if you made
+changes.
+
+Attribution: "Tabstop Kit"
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Official legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+WCAG is a W3C specification and EN 301 549 is an ETSI/CEN/CENELEC standard.
+The clause references and success criterion names are factual references to
+those documents. The plain-English checks are our own short summaries.
